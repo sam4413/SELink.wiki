@@ -1,0 +1,2 @@
+Welcome to the AMPLink wiki!
+**This is still a WIP, but I will add a wiki for everyone if they need help setting up AMP, or configuring it. If your confused on how to install it, visit the readme file in the root directory **
